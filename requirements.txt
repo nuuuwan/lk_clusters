@@ -1,1 +1,7 @@
 utils-nuuuwan
+gig-nuuuwan
+scikit-learn 
+numpy
+geopandas
+matplotlib
+pandas
